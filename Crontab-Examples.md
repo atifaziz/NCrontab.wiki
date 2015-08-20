@@ -1,5 +1,3 @@
-# Examples of Crontab Expressions
-
 Following are examples of crontab expressions and how they would interpreted as a recurring schedule.
 
     * * * * *

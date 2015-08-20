@@ -1,5 +1,3 @@
-# Crontab Format & Expressions
-
 A crontab expression are a very compact way to express a recurring schedule. A single expression is composed of 5 space-delimited fields:
 
     MINUTES HOURS DAYS MONTHS DAYS-OF-WEEK

@@ -1,8 +1,6 @@
-# Using NCrontab with SQL Server 2005
-
 This article shows how to use NCrontab to generate occurrences of a crontab-style schedule as a table in SQL Server (2005 or later), which can then be used in queries and especially joins to do interesting things.
 
-## Writing the Table-Valued Function in C# ##
+# Writing the Table-Valued Function in C# #
 
 The `SqlCrontab` class below implements a managed table-value function called `GetOccurrences` that relies NCrontab for its implementation. Given a crontab expression and a range of time, `GetOccurrences` will yield occurrences as a table with a single column typed as `DATETIME`:
 
@@ -52,7 +50,7 @@ Assuming you are in the same directory as where the above sample code resides in
 
     csc /t:library /r:NCrontab.dll /out:NCrontab.Samples.dll *.cs
 
-## Registering with SQL Server
+# Registering with SQL Server
 
 Next, in a SQL Server database where you wish to use this function, execute the following SQL batch to register the assembly and function.
 
@@ -83,7 +81,7 @@ GO
 
 For more information, see [Enabling CLR Integration](http://msdn.microsoft.com/en-us/library/ms131048.aspx) topic in [SQL Server Books Online](http://msdn.microsoft.com/en-us/library/bb545450.aspx).
 
-## Crontab Schedule Occurrences in SQL Queries
+# Crontab Schedule Occurrences in SQL Queries
 
 Now, the new `dbo.CrontabSchedule` can be used in a query. For example, the following query will yield all occurrences of February 29th between 1900 and 2000:
 
@@ -121,7 +119,7 @@ The result of the above query should look like this:
 1996-02-29 12:00:00.000
 ```
 
-## Multiple Schedule Occurrences with Unions
+# Multiple Schedule Occurrences with Unions
 
 Suppose you want to have a schedule that yields midnight on 1st, 2nd and 3d of February and then on 4th, 5th or 6th of March. Unfortunately, you cannot express this in a single crontab expression. What you can do, however, is use two expressions and `UNION` their results as shown in the example below :
 
@@ -168,6 +166,6 @@ The result of the above query should look like this:
 2004-03-06 12:00:00.000
 ```
 
-## Conclusion
+# Conclusion
 
 Now go and get creative. :)
