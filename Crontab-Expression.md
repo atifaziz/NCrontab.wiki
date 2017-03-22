@@ -17,7 +17,7 @@ The table below lists the valid values for each field:
 |----------------|----------|-----------------------------------------------------------|
 | `MINUTES`      |    0-59  | -                                                         |
 | `HOURS`        |    0-23  | -                                                         |
-| `DAYS`         |    0-31  | -                                                         |
+| `DAYS`         |    1-31  | -                                                         |
 | `MONTHS`       |    1-12  | Zero (0) is not valid. Month names also accepted.         |
 | `DAYS-OF-WEEK` |    0-6   | Where zero (0) means Sunday. Names of days also accepted. |
 
