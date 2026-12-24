@@ -169,3 +169,7 @@ The result of the above query should look like this:
 # Conclusion
 
 Now go and get creative. :)
+
+---
+
+- 💾 [`NCrontab.Samples.SqlServer.zip`](https://github.com/user-attachments/files/36812094/NCrontab.Samples.SqlServer.zip)
